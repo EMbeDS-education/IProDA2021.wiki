@@ -1,4 +1,4 @@
-Questa è la home page dei corsi **IProDA: Introduction to Programming and Data Analysis**
+Questa è la home page del corso [**IProDA: Introduction to Programming and Data Analysis**](https://www.artes4.it/web/guest/-/iproda-introduction-to-programming-and-data-analysis-in-python)
 - **Module 1**
 - **Module 2**
 
@@ -12,16 +12,17 @@ Il menù alla destra può essere usato per navigare pagine di interesse per il c
 ***
 
 
-# SYLLABUS INFORMATION
-(_as of Feb 02, 2021 –- subject to change_)
+# SYLLABUS
+(_aggiornato al 6 Aprile, 2021 –- soggetto a modifiche_)
 
-**Course responsible**: Andrea Vandin (andrea.vandin@santannapisa.it)
-
-**Co-lecturer**: Daniele Licari (daniele.licari@santannapisa.it)
+**Responsabili del corso**: 
+- Andrea Vandin (andrea.vandin@santannapisa.it)
+- Daniele Licari (daniele.licari@santannapisa.it)
  
-**Language**: Italian
-
-**Duration**: Module 1 20h, February 22 – March 12, 2021; Module 2 10h, March 22 – March 31, 2021.
+**Durata**: 
+- Module 1: 17h + 6h &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;, 19 aprile – 03 maggio, 2021; 
+- Module 2: &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;6h + 13h, 30 aprile – 10 maggio, 2021.<br/>
+I due moduli condividono 6 ore finali di M1 che servono anche 
 
 ### Description 
 This course introduces students to programming and data processing, using python as reference language.
