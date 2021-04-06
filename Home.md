@@ -27,22 +27,20 @@ I due moduli condividono 6 ore finali di M1 che servono anche
 
 ### Descrizione
 Il corso introduce i partecipanti alla programmazione e all'analisi dei dati utilizzando python.
-- Module 1  offre una introduzione strutturata alla programmazione per non-informatici, fatta da informatici.<br/>
+- **Module 1**  offre una introduzione strutturata alla programmazione per non-informatici, fatta da informatici.<br/>
 Il modulo introduce i partecipanti ai principi fondamentali della programmazione, con applicazioni di base alla analisi di dati.<br/>
 Il modulo copre una varia gamma di nozioni a partire da quelle basilari della programmazione (variabili, data types, strutture dati, modularizzazione, …), fino a funzionalità di analisi di dati (lettura, manipolazione, and visualizzazione di dati accessibili in locale o in remoto tramite API). Il modulo termina introducendo librerie python popolari per data manipulation e visualization (NumPy, Pandas, Seaborn), applicate a semplici applicazioni.
 
-- Module 2 introduce i componenti tipici di pipelines di data analysis.<br/>
-Il modulo riprende l'introduzione a librerie python popolari per data manipulation e visualization (NumPy, Pandas, Seaborn). Il toolset è quindi applicato ad un case study più complesso riguardante la creazione di classificatori di tumori al seno benigni o maligni (altri datasets possono essere considerati in base ad accordi preventivi). Questo permette di introdurre in maniera interattiva ed applicata aspetti di machine learning come data preprocessing, riduzione della dimensionalità, clustering, e classificazione. <br/>
+- **Module 2** introduce i componenti tipici di pipelines di data analysis.<br/>
+Il modulo riprende l'introduzione a librerie python popolari per data manipulation e visualization (NumPy, Pandas, Seaborn).<br/>
+Il toolset è quindi applicato ad un case study più complesso riguardante la creazione di classificatori di tumori al seno benigni o maligni (altri datasets possono essere considerati in base ad accordi preventivi). Questo permette di introdurre in maniera interattiva ed applicata aspetti di machine learning come data preprocessing, riduzione della dimensionalità, clustering, e classificazione. <br/>
 Il modulo si conclude presentando KNIME, un linguaggio molto moderno e popolare che permette di creare progetti di data analysis complessi in maniera puramente grafica (ma integrabile con python). 
 
+### Obiettivi
+Un partecipante che raggiunge gli obiettivi del corso acquisirà una comprensione delle problematiche e dei task inerenti alla programmazione informatica e all'analisi dei dati. Il partecipante sarà in grado di scrivere programmi python di varia natura, con focus all'analisi dei dati e alle attività predittive.
 
-
-
-This course introduces students to programming and data processing, using python as reference language.
-
-- **Module 1** introduces the students to the fundamental principles of structured programming with basic applications to data processing. The module starts from basic notions of programming (variables, data types, collections, control & repetition structures, functions & modules), up to basic data processing functionalities (loading, manipulation, and visualization of CSV data).
-
-- **Module 2** introduces the students to the components of typical data analysis processes. It first builds the necessary toolset by introducing popular Python libraries for data manipulation/visualization (NumPy, Pandas), applied to simple applications. The toolset is then applied to a more complex case study on the classification of benign and malignant breast cancer, including aspects of data preprocessing, dimensionality reduction, clustering, and classification. If time permits, the module will also present KNIME, a popular python-integrated workflow-based language for data analysis.
+### Prerequisiti
+Nessun prerequisito per Module 1. Module 2 richiede esperienza in programmazione in python, che può essere ottenuto ad esempio frequentando Module 1.
 
 A student who has met the objectives of the course will acquire an understanding of the issues and tasks involved in structured computer programming and data analysis, so to be able to make informed decisions. The student will be able to write Python programs of various nature, with a focus on complex data analysis tasks.
 
