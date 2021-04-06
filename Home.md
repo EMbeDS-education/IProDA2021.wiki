@@ -7,7 +7,7 @@ Il corso
 - è offerto nel contesto di [ARTES4.0](https://www.artes4.it/), 
 - offre skills e nozioni critiche per la ricerca promossa da [EMbeDS](https://www.embeds.santannapisa.it/). 
 
-Il menù alla destra può essere usato per navigare pagine di interesse per il corso, per esempio per consultare il calendario, per accedere a datasets di esempio, o per consultare le slides, il codice ed altro materiale dalle lezioni.
+Il menù alla destra può essere usato per navigare pagine interenti al corso, per esempio per consultare le slides, il codice ed altro materiale dalle lezioni.
 
 ***
 
@@ -19,10 +19,11 @@ Il menù alla destra può essere usato per navigare pagine di interesse per il c
 - Andrea Vandin (andrea.vandin@santannapisa.it)
 - Daniele Licari (daniele.licari@santannapisa.it)
  
-**Durata**: 
+**Durata**:<br/>
+I due moduli condividono 6 ore finali di M1 che servono anche 
 - Module 1: 17h + 6h &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;, 19 aprile – 03 maggio, 2021; 
 - Module 2: &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;6h + 13h, 30 aprile – 10 maggio, 2021.<br/>
-I due moduli condividono 6 ore finali di M1 che servono anche 
+
 
 ### Description 
 This course introduces students to programming and data processing, using python as reference language.
