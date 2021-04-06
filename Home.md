@@ -46,20 +46,17 @@ A student who has met the objectives of the course will acquire an understanding
 
 **Prerequisites**: No prerequisites for Module 1, while Module 2 requires knowledge on computer programming obtained attending Module 1. 
 
-### Materials
-The course makes extensive use of online repositories and game-based e-learning platforms to
-- [GitHub Wiki](https://github.com/EMbeDS-education/StatsAndComputing20202021/wiki): collect and distribute slides, coding examples, datasets, and further course material
-- [Repl](https://repl.it/): distribute and automatically provide feedback for weekly coding assignments 
-  - [Our Repl team ](http://bit.ly/IPDPSSSA20_21Repl)
-  - [FIRST-TIME-REGISTRATION](http://bit.ly/IPDPSSSA20_21ReplFirst)
-- [Kahoot](https://kahoot.com/): perform online quizzes to monitor the learning process
+### Materiale
+Il corso usa estensivamente repositories online e piattaforme di e-learning gamificate  
+- GitHub Wiki (sito web e repository): raccoglie slides, esempi di codice, datasets, ed ulteriore materiale
+- Colab: raccoglie esercizi di coding che vengono testati automaticamente offrendo una esperienza ‘hands on’ sin dalla prima lezione
+- Kahoot: offre quiz online ‘gamified’ per monitorare il processo di learning
+- Il corso non usa '_semplici slides in pdf_’, ma un ambiente integrato (jupyterlab) per presentare in un unico documento codice eseguibile e materiale didattico grafico.
 
-Where possible, we will also coordinate some content and Practicum activities with the course Topics in Statistical Learning (Module 1: 20h, February 22 – March 12, 2021; Module 2: 10h, March 22 – April 4, 2021).
-
-Suggested books are 
+Libri suggeriti sono
 - Learning Python, M. Lutz
 - Python for Data Analysis, W. McKinney
 - Statistics and Machine Learning in Python, E.Duchesnay, T.Löfstedt, F.Younes
 
-We will employ **Pyhton** as the programming language and statistical software of choice for the course. 
-- Please visit the _setup your machine_ entry on the right sidebar
+Useremo **Pyhton** come linguaggio di programmazione.
+- Si prega di visitare la pagina _setup your machine_ nel menù a destra
