@@ -42,9 +42,6 @@ Un partecipante che raggiunge gli obiettivi del corso acquisirà una comprension
 ### Prerequisiti
 Nessun prerequisito per Module 1. Module 2 richiede esperienza in programmazione in python, che può essere ottenuto ad esempio frequentando Module 1.
 
-A student who has met the objectives of the course will acquire an understanding of the issues and tasks involved in structured computer programming and data analysis, so to be able to make informed decisions. The student will be able to write Python programs of various nature, with a focus on complex data analysis tasks.
-
-**Prerequisites**: No prerequisites for Module 1, while Module 2 requires knowledge on computer programming obtained attending Module 1. 
 
 ### Materiale
 Il corso usa estensivamente repositories online e piattaforme di e-learning gamificate  
