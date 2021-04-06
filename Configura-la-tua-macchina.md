@@ -9,8 +9,8 @@ Questa pagina spiega come installare Python, l'editor Jupyter, e Knime nella tua
 4. Testa la tua installazione Python
    1. Apri un terminale (Unix, Mac OS) o prompt dei comandi (Windows - cerca per cmd)
    2. Scrivi `python3 --version`. Dovresti ottenere: `Python 3.8.X`
-   3. Altrimenti scrivi `python --version`. Dovresti ottenere: `Python 3.8.X`
-      * _NOTA: Nel resto di questa pagina ci riferiremo sempre a `python3`. Usa `python` se è stato necessario quis_
+      *. Altrimenti scrivi `python --version`. Dovresti ottenere: `Python 3.8.X`
+         * _NOTA: Nel resto di questa pagina ci riferiremo sempre a `python3`. Usa `python` se è stato necessario quis_
    4. Riavvia la tua macchina
 
 
