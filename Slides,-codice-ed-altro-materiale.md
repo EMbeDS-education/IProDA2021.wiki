@@ -11,6 +11,8 @@ Per scaricare un notebook jupyter, fare right-click sul link, e selezionare 'Sal
         * [Hello, World!](https://github.com/EMbeDS-education/IProDA2021/raw/main/jupyter/jupyterNotebooks/HelloWorld.ipynb)
         * [Console I/O and Variables](https://github.com/EMbeDS-education/IProDA2021/raw/main/jupyter/jupyterNotebooks/in_class_01ConsoleIOandVariables.ipynb)
 * [Risultati del Kahoot](https://github.com/EMbeDS-education/IProDA2021/raw/main/kahoot/IPDP20202021_Class0.xlsx)
+* [Esercizi di auto-valutazione](https://github.com/EMbeDS-education/IProDA2021/raw/main/jupyter/jupyterNotebooks/exercises/01ConsoleIOandVariables.ipynb) [[rendered](https://github.com/EMbeDS-education/StatsAndComputing20202021/blob/main/IPDP/jupyter/jupyterNotebooks/exercises/01ConsoleIOandVariables.ipynb)] 
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/EMbeDS-education/StatsAndComputing20202021/blob/main/IPDP/jupyter/jupyterNotebooks/exercises/01ConsoleIOandVariables.ipynb)
 
 ### Class 2:
 * Notebooks Jupyter: 
