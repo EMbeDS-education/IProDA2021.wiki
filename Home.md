@@ -45,9 +45,9 @@ Il corso introduce i partecipanti alla programmazione e all'analisi dei dati uti
 | 1 | M1 | 14-19 | Introduction & I/O Console & Variables & Data types |
 | 2 | M1 | 15-18 | Collections & First plots |
 | 3 | M1 | 15-18 | Control statements & CSV manipulation on COVID19 data |
-| 4 | M1 | 15-18 | Functions & Applications epidemiological models. <br/> Creation of word clouds from online news |
+| 4 | M1 | 15-18 | Functions & Application to epidemiological models. <br/> Creation of word clouds from online news |
 | 5 | M1 | 15-18 | Modules & Exceptions & Object Oriented Programming |
-| 6<br/>7 | M1&M2 | 15-18 | Advanced libraries for data manipulation/visualization <br/> Application to official Italian COVID'19 data. <br/> Application to Yahoo! Finance stock prices |
+| 6<br/>7 | M1&M2 | 15-18 | Advanced libraries for data manipulation/visualization <br/> Application to official Italian COVID'19 data <br/> Application to Yahoo! Finance stock prices |
 | 8 | M2 | 14-19 | Introduction to ML & Data pre-processing <br/> Unsupervised ML & Project supervision |
 | 9 | M2 | 14-18 | Supervised ML & Project supervision |
 | 10 | M2 | 14-18 | Introduction to KNIME & Project supervision |
