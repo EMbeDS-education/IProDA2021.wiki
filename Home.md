@@ -21,8 +21,9 @@ Il menù alla destra può essere usato per navigare pagine interenti al corso, p
  
 ### Durata
 I due moduli condividono 6 ore finali di M1 che servono anche 
-- Module 1: 17h + 6h &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;, 19 aprile – 03 maggio, 2021; 
-- Module 2: &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;6h + 13h, 30 aprile – 10 maggio, 2021.<br/>
+- Module 1: 17h + 6h &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;, 2 settimane, 5+2 lezioni; 
+- Module 2: &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;6h + 13h, 2 settimane, 2+3 lezioni
+- Lezioni da 3 ore
 
 
 ### Descrizione
