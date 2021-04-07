@@ -43,7 +43,8 @@ Il corso introduce i partecipanti alla programmazione e all'analisi dei dati uti
 Un partecipante che raggiunge gli obiettivi del corso acquisirà una comprensione delle problematiche e dei task inerenti alla programmazione informatica e all'analisi dei dati. Il partecipante sarà in grado di scrivere programmi python di varia natura, con focus all'analisi dei dati e alle attività predittive.
 
 ### Prerequisiti
-Nessun prerequisito per Module 1. Module 2 richiede esperienza in programmazione in python, che può essere ottenuto ad esempio frequentando Module 1.
+- Nessun prerequisito per Module 1.
+- Module 2 richiede esperienza in programmazione in python, che può essere ottenuto ad esempio frequentando Module 1.
 
 
 ### Materiale
