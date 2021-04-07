@@ -27,14 +27,16 @@ I due moduli condividono 6 ore finali di M1 che servono anche
 
 ### Descrizione
 Il corso introduce i partecipanti alla programmazione e all'analisi dei dati utilizzando python.
-- **Module 1**  offre una introduzione strutturata alla programmazione per non-informatici, fatta da informatici.<br/>
-Il modulo introduce i partecipanti ai principi fondamentali della programmazione, con applicazioni di base alla analisi di dati.<br/>
-Il modulo copre una varia gamma di nozioni a partire da quelle basilari della programmazione (variabili, data types, strutture dati, modularizzazione, …), fino a funzionalità di analisi di dati (lettura, manipolazione, and visualizzazione di dati accessibili in locale o in remoto tramite API). Il modulo termina introducendo librerie python popolari per data manipulation e visualization (NumPy, Pandas, Seaborn), applicate a semplici applicazioni.
+- **Module 1**  
+  * Offre una introduzione strutturata alla programmazione per non-informatici, fatta da informatici.
+  * Introduce i partecipanti ai principi fondamentali della programmazione, con applicazioni di base alla analisi di dati.
+  * Copre una varia gamma di nozioni a partire da quelle basilari della programmazione (variabili, data types, strutture dati, modularizzazione, …), fino a funzionalità di analisi di dati (lettura, manipolazione, and visualizzazione di dati accessibili in locale o in remoto tramite API). Il modulo termina introducendo librerie python popolari per data manipulation e visualization (NumPy, Pandas, Seaborn), applicate a semplici applicazioni.
 
-- **Module 2** introduce i componenti tipici di pipelines di data analysis.<br/>
-Il modulo riprende l'introduzione a librerie python popolari per data manipulation e visualization (NumPy, Pandas, Seaborn).<br/>
-Il toolset è quindi applicato ad un case study più complesso riguardante la creazione di classificatori di tumori al seno benigni o maligni (altri datasets possono essere considerati in base ad accordi preventivi). Questo permette di introdurre in maniera interattiva ed applicata aspetti di machine learning come data preprocessing, riduzione della dimensionalità, clustering, e classificazione. <br/>
-Il modulo si conclude presentando KNIME, un linguaggio molto moderno e popolare che permette di creare progetti di data analysis complessi in maniera puramente grafica (ma integrabile con python). 
+- **Module 2** 
+  * Introduce i componenti tipici di pipelines di data analysis.
+  * Riprende l'introduzione a librerie python popolari per data manipulation e visualization (NumPy, Pandas, Seaborn).
+  * Il toolset è quindi applicato ad un case study più complesso riguardante la creazione di classificatori di tumori al seno benigni o maligni (altri datasets possono essere considerati in base ad accordi preventivi). Questo permette di introdurre in maniera interattiva ed applicata aspetti di machine learning come data preprocessing, riduzione della dimensionalità, clustering, e classificazione.
+  * Si conclude presentando KNIME, un linguaggio molto moderno e popolare che permette di creare progetti di data analysis complessi in maniera puramente grafica (ma integrabile con python). 
 
 ### Obiettivi
 Un partecipante che raggiunge gli obiettivi del corso acquisirà una comprensione delle problematiche e dei task inerenti alla programmazione informatica e all'analisi dei dati. Il partecipante sarà in grado di scrivere programmi python di varia natura, con focus all'analisi dei dati e alle attività predittive.
