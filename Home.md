@@ -39,6 +39,19 @@ Il corso introduce i partecipanti alla programmazione e all'analisi dei dati uti
   * Il toolset è quindi applicato ad un case study più complesso riguardante la creazione di classificatori di tumori al seno benigni o maligni (altri datasets possono essere considerati in base ad accordi preventivi). Questo permette di introdurre in maniera interattiva ed applicata aspetti di machine learning come data preprocessing, riduzione della dimensionalità, clustering, e classificazione.
   * Si conclude presentando KNIME, un linguaggio molto moderno e popolare che permette di creare progetti di data analysis complessi in maniera puramente grafica (ma integrabile con python). 
 
+### Lecture plan
+| Class | Module | Time | Topic|
+|:-:|:-:|-:|:-:|
+| 1 | M1 | 14-19 | Introduction & I/O Console & Variables & Data types |
+| 2 | M1 | 15-18 | Collections & First plots |
+| 3 | M1 | 15-18 | Control statements & CSV manipulation on COVID19 data |
+| 4 | M1 | 15-18 | Functions & applications epidemiological models. <br/> Creation of word clouds from online news |
+| 5 | M1 | 15-18 | Modules & Exceptions & Object Oriented Programming |
+| 6<br/>7 | M1&M2 | 15-18 | Advanced libraries for data manipulation/visualization <br/> Application to official Italian COVID'19 data. <br/> Application to Yahoo! Finance stock prices |
+| 8 | M2 | 14-19 | Introduction to ML & Data pre-processing <br/> Unsupervised ML & Project supervision |
+| 9 | M2 | 14-18 | Supervised ML & Project supervision |
+| 10 | M2 | 14-18 | Introduction to KNIME & Project supervision |
+
 ### Obiettivi
 Un partecipante che raggiunge gli obiettivi del corso acquisirà una comprensione delle problematiche e dei task inerenti alla programmazione informatica e all'analisi dei dati. Il partecipante sarà in grado di scrivere programmi python di varia natura, con focus all'analisi dei dati e alle attività predittive.
 
