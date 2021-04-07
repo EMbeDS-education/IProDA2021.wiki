@@ -22,6 +22,8 @@ https://github.com/EMbeDS-education/StatsAndComputing20202021/blob/main/IPDP/jup
     * Creato o modificato a lezione
         * [Data types and operations](https://github.com/EMbeDS-education/IProDA2021/raw/main/jupyter/jupyterNotebooks/in_class_02DataTypesAndOperations.ipynb)
 * [Risultati del Kahoot](https://github.com/EMbeDS-education/IProDA2021/raw/main/kahoot/IPDP20202021_Class01.xlsx)
+* [Esercizi di auto-valutazione](https://github.com/EMbeDS-education/IProDA2021/raw/main/jupyter/jupyterNotebooks/exercises/01ConsoleIOandVariables.ipynb) [[rendered](https://github.com/EMbeDS-education/StatsAndComputing20202021/blob/main/IPDP/jupyter/jupyterNotebooks/exercises/01ConsoleIOandVariables.ipynb)] 
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/EMbeDS-education/StatsAndComputing20202021/blob/main/IPDP/jupyter/jupyterNotebooks/exercises/01ConsoleIOandVariables.ipynb)
 
 ### Class 3:
 * Notebooks Jupyter: 
@@ -31,6 +33,8 @@ https://github.com/EMbeDS-education/StatsAndComputing20202021/blob/main/IPDP/jup
     * Creato o modificato a lezione
         * [Collections and first taste of plots](https://github.com/EMbeDS-education/IProDA2021/raw/main/jupyter/jupyterNotebooks/in_class_03Collections.ipynb)
 * [Risultati del Kahoot](https://github.com/EMbeDS-education/IProDA2021/raw/main/kahoot/IPDP20202021_Class02.xlsx)
+* [Esercizi di auto-valutazione](https://github.com/EMbeDS-education/IProDA2021/raw/main/jupyter/jupyterNotebooks/exercises/01ConsoleIOandVariables.ipynb) [[rendered](https://github.com/EMbeDS-education/StatsAndComputing20202021/blob/main/IPDP/jupyter/jupyterNotebooks/exercises/01ConsoleIOandVariables.ipynb)] 
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/EMbeDS-education/StatsAndComputing20202021/blob/main/IPDP/jupyter/jupyterNotebooks/exercises/01ConsoleIOandVariables.ipynb)
 
 ### Class 4:
 * Notebooks Jupyter: 
@@ -40,6 +44,8 @@ https://github.com/EMbeDS-education/StatsAndComputing20202021/blob/main/IPDP/jup
     * Creato o modificato a lezione
         * [Control and repetition statements (if, loops), and CSV manipulation/visualization applied on COVID-19 data](https://raw.githubusercontent.com/EMbeDS-education/StatsAndComputing20202021/main/IPDP/jupyter/jupyterNotebooks/in_class_04ControlAndRepetitionStatements.ipynb) 
 * [Risultati del Kahoot](https://github.com/EMbeDS-education/IProDA2021/raw/main/kahoot/IPDP20202021_Class03.xlsx)
+* [Esercizi di auto-valutazione](https://github.com/EMbeDS-education/IProDA2021/raw/main/jupyter/jupyterNotebooks/exercises/01ConsoleIOandVariables.ipynb) [[rendered](https://github.com/EMbeDS-education/StatsAndComputing20202021/blob/main/IPDP/jupyter/jupyterNotebooks/exercises/01ConsoleIOandVariables.ipynb)] 
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/EMbeDS-education/StatsAndComputing20202021/blob/main/IPDP/jupyter/jupyterNotebooks/exercises/01ConsoleIOandVariables.ipynb)
 
 ### Class 5:
 * Notebooks Jupyter: 
@@ -54,6 +60,8 @@ https://github.com/EMbeDS-education/StatsAndComputing20202021/blob/main/IPDP/jup
         * [Functions and applications to analysis of SIR models](https://github.com/EMbeDS-education/IProDA2021/raw/main/jupyter/jupyterNotebooks/in_class_05Functions.ipynb) 
         * [Creation of word clouds for COVID-related online news](https://raw.githubusercontent.com/EMbeDS-education/StatsAndComputing20202021/main/IPDP/jupyter/jupyterNotebooks/in_class_05WordCloudCovid.ipynb) 
 * [Risultati del Kahoot](https://github.com/EMbeDS-education/IProDA2021/raw/main/kahoot/IPDP20202021_Class04.xlsx)
+* [Esercizi di auto-valutazione](https://github.com/EMbeDS-education/IProDA2021/raw/main/jupyter/jupyterNotebooks/exercises/01ConsoleIOandVariables.ipynb) [[rendered](https://github.com/EMbeDS-education/StatsAndComputing20202021/blob/main/IPDP/jupyter/jupyterNotebooks/exercises/01ConsoleIOandVariables.ipynb)] 
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/EMbeDS-education/StatsAndComputing20202021/blob/main/IPDP/jupyter/jupyterNotebooks/exercises/01ConsoleIOandVariables.ipynb)
 
 ### Class 6:
 * Notebooks Jupyter: 
@@ -68,6 +76,8 @@ https://github.com/EMbeDS-education/StatsAndComputing20202021/blob/main/IPDP/jup
            * [Imported Jupyter notebook](https://raw.githubusercontent.com/EMbeDS-education/StatsAndComputing20202021/main/IPDP/jupyter/jupyterNotebooks/otherpath/test_import_nb_Copy1.ipynb)
     * Creato o modificato a lezione
         * [Modules, Exceptions, and Object-oriented Programming and applications to betting markets](https://github.com/EMbeDS-education/IProDA2021/raw/main/jupyter/jupyterNotebooks/in_class_06ModulesExceptionsAndOOP.ipynb) 
+* [Esercizi di auto-valutazione](https://github.com/EMbeDS-education/IProDA2021/raw/main/jupyter/jupyterNotebooks/exercises/01ConsoleIOandVariables.ipynb) [[rendered](https://github.com/EMbeDS-education/StatsAndComputing20202021/blob/main/IPDP/jupyter/jupyterNotebooks/exercises/01ConsoleIOandVariables.ipynb)] 
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/EMbeDS-education/StatsAndComputing20202021/blob/main/IPDP/jupyter/jupyterNotebooks/exercises/01ConsoleIOandVariables.ipynb)
 
 ### Class 7:
 * Notebooks Jupyter: 
